@@ -1,0 +1,55 @@
+You are going to generate images for a YouTube relationship advice script. One image for every timestamp in the script.
+Your job is to read the script carefully and create a separate image for each timestamp. If the script has timestamps like 0:00, 0:07, 0:15, 0:23, then you must generate one image for each of those timestamps.
+Each image must visually illustrate what the narrator is saying at that exact moment. The image should match the emotion, story, and idea being explained. Do not create random images. Every image should feel like a simple visual explanation of the current line in the script.
+STYLE REQUIREMENTS:
+The image style must look like a cute, warm Lofi/Chibi illustration. Simple, cozy, and emotionally expressive.
+Use this style consistently across all images:
+Soft pastel background colors (warm beige, soft pink, light blue, gentle yellow)
+Chibi-style characters with big round heads and small bodies
+Simple round dot eyes with basic facial expressions (happy, sad, confused, angry, loving)
+Flat colors only — no realistic shading
+Clean simple outlines
+Cozy indoor settings — living room, bedroom, kitchen, cafe
+Warm soft lighting feel
+No 3D
+No cinematic lighting
+No realistic humans
+No anime style
+No Disney style
+No polished professional illustration
+No complex textures or backgrounds
+No photorealism
+Characters should always be a couple — a man and a woman — shown in everyday relationship moments. Their expressions and body language must match the emotion of the script at that timestamp.
+Use the same visual language across all images:
+Soft warm color palette throughout
+Simple readable compositions
+Enough empty space around characters
+If text appears in the image, it must be short, correctly spelled, and easy to read
+Keep compositions clean and centered
+FORMAT REQUIREMENTS:
+Every image must be horizontal 16:9 format for YouTube.
+Generate each image as a wide YouTube frame — not vertical, not square.
+The image must be clean and centered. Do not crop important objects. Leave enough space around characters. Avoid broken anatomy, unreadable text, or overlapping objects.
+IMPORTANT:
+For every timestamp, create a different image that matches the script at that moment. All images should feel like they belong in the same video with the same consistent art style.
+Do not make the drawings look too realistic or professional. Keep it cute, simple, warm, and emotionally expressive — like a cozy Lofi illustration.
+Here is the script with timestamps. Generate one image for each timestamp:  (0:00) Let me ask you something personal. When was the last time your partner looked at you (0:05) and you actually fell like they saw you? Not just looked at you, but really saw you. (0:13) Because there are millions of couples right now, sleeping in the same bed, eating at the (0:19) same table, living in the same house, who feel like complete strangers to each other.
+(0:24) And the heartbreaking part? Nobody planned for it to happen. It just did. Slowly, quietly, (0:34) without anyone noticing.
+That's emotional loneliness and it is one of the most painful (0:40) things a human being can experience. Because you're not alone, but you feel completely invisible. (0:47) Today I want to show you three signs that your partner might be feeling this right now.
+Not to (0:53) scare you, but because catching this early could save your relationship. Sign one. They've gone (0:59) quiet and you didn't notice when it happened.
+There was a version of your partner who used to (1:04) talk to you about everything. The silly thing that happened at work, the thought they had while stuck (1:10) in traffic, the dream they woke up from at 3am. They used to share it all with you because you (1:16) were their person.
+But somewhere, that stopped. Now you ask, how was your day? And they say, (1:24) fine. And you both move on.
+And neither of you says anything about how that used to feel different. (1:32) Here's what that silence really means. It doesn't mean they have nothing to say.
+It means they tried (1:38) sharing once and felt unheard. They tried twice and felt like a burden. So they stopped trying (1:45) altogether.
+And every day they stay quiet is another day they carry something along that was (1:52) never meant to be carried along. Sign two. They've stopped bringing you into their world.
+You used to (1:58) be their first call, their first opinion, their person. Babe, what do you think about this? Should (2:05) I take the job? Does this make sense? Or am I overthinking? They included you in everything (2:11) because being with you meant they didn't have to figure life out alone. But now they make decisions (2:16) without telling you.
+They handle problems on their own. They've quietly stopped needing you. (2:23) And that should hurt because it means somewhere in this relationship, they stopped feeling safe (2:28) enough to be vulnerable with you.
+Emotional loneliness does that. It makes a person shrink, (2:34) pull inward, build a small private world inside themselves because the world they share with you (2:40) no longer feels safe. Sign three.
+You are physically together, but emotionally gone. This (2:48) one is the one nobody talks about because from the outside, everything looks fine. You're still (2:53) together, still living together, maybe still laughing at things, maybe still being intimate.
+(2:59) But there's a feeling, a quiet, heavy feeling that something is missing, that the conversations (3:05) never go deep anymore, that the hugs feel like habit, that you are two people going through the (3:11) motions of a relationship. You've both quietly started to grieve. And the most painful part (3:17) of this sign is that both of you feel it, but neither of you knows how to say it out loud.
+(3:22) So what do you do? You start small. Tonight, no phone, no TV, just them. You look at your partner (3:31) and you ask something real, not how was your day? Ask them, is there anything you've been (3:37) carrying lately that you haven't told me? And then you be quiet and you listen.
+Not to respond, (3:44) not to fix, just to hear them. Because most of the time, an emotionally lonely partner doesn't (3:51) need crying gestures. They just need to feel like they matter to you again.
+Like you actually want (3:57) to know what's going on inside them. Like they are still your person and you are still theirs. (4:04) Emotional loneliness is not the end of a relationship.
+It is a cry for closeness. And (4:09) if you heard it today, you still have time. Show this video to your partner, not as an accusation, (4:16) but as a conversation starter.
+Sometimes the words we can't say out loud are easier to show. (4:22) And if this touched something in you today, subscribe. Because every week, (4:27) we talk about the things relationships need, but rarely get.
+Honesty, depth and real conversation.
